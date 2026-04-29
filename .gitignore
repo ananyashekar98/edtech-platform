@@ -1,0 +1,10 @@
+node_modules/
+.next/
+venv/
+backend/venv/
+.env
+__pycache__/
+*.exe
+*.msi
+*.log
+*.zip
